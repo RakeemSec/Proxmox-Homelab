@@ -4,7 +4,7 @@ A Proxmox-based homelab built for hands-on cybersecurity skill development — S
 
 ## Why I Built This
 
-I'm transitioning into a cybersecurity career, and I wanted practical experience beyond coursework. This lab lets me deploy, break, and fix the same kinds of tools used in real security operations: SIEM and detection in a SOC context, and identity and access management with SSO. Documenting each build here turns that experience into a record of what I can actually do.
+I have 9+ years of enterprise IT experience, and I built this lab to practice security and infrastructure work hands-on. It gives me a place to deploy, break, and fix services covering network security, remote access, storage, monitoring, and single sign-on. Documenting each build here turns that experience into a record of what I can actually do.
 
 ## Stack
 
@@ -18,7 +18,6 @@ I'm transitioning into a cybersecurity career, and I wanted practical experience
 - Uptime Kuma
 - Vaultwarden
 - BookStack
-- n8n
 
 ## Related Projects
 
