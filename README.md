@@ -16,7 +16,6 @@ I have 9+ years of enterprise IT experience, and I built this lab to practice se
 - TrueNAS
 - Authentik
 - Uptime Kuma
-- Vaultwarden
 - BookStack
 
 ## Related Projects
